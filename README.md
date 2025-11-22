@@ -33,6 +33,7 @@ Products(id, name, price)
 
 
 git clone https://github.com/anittakurian/Tiny-SQL-Expert.git
+
 cd Tiny-SQL-Expert
 
 
