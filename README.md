@@ -32,8 +32,8 @@ Products(id, name, price)
 ### **1. Clone the repository**
 
 
-git clone https://github.com/<your-username>/tiny-sql-expert.git
-cd tiny-sql-expert
+git clone https://github.com/anittakurian/Tiny-SQL-Expert.git
+cd Tiny-SQL-Expert
 
 
 ### **2. Create and activate a virtual environment**
